@@ -10,9 +10,9 @@ Welcome to the training wiki!
 
 hi`abc`_hi_
 
-'''
+```
 you can copy this
-'''
+```
 
 
 
