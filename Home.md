@@ -14,9 +14,9 @@ hi`abc`_hi_
 you can copy this
 ```
 
-Step#2:
+Step#2: Do the following:
 
-_HINT: Click on the Refresh button on the right_
+`HINT: Click on the Refresh button on the right`
 
 
 
