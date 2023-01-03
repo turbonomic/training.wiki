@@ -1,1 +1,1 @@
- Fetch Lab #1 from here: 
+ Fetch Lab #1 from [here](https://github.com/turbonomic/training/wiki/Lab-%231): 
