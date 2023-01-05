@@ -50,9 +50,18 @@ _`HINT: Once the status is updated to "Ready", your ROKS Cluster is available to
 4. Once you click on your Cluster URL, you should be able to view your cluster details
 <img width="584" alt="Screen Shot 2023-01-05 at 1 02 38 AM" src="https://user-images.githubusercontent.com/120619503/210712623-2cc1db16-1d40-4917-90cd-c006bd5d74ce.png">
 
-_`HINT: When you click on the "OpenShift Web Console" button, it will auto login as shown below and gives you full access to the Operator Hub for Turbonomic installation.  Make sure that pop-ups are enabled`_
+_`HINT: When you click on the "OpenShift Web Console" button, it will auto login as shown below and gives you full access to the Operator Hub for Turbonomic installation. Make sure that pop-ups are enabled`_
 
 <img width="584" alt="Screen Shot 2023-01-05 at 1 02 55 AM" src="https://user-images.githubusercontent.com/120619503/210712633-8a595fd5-3020-4d25-b478-7463c6251e41.png">
+
+5. Create a new Project and name it as YourFirstName
+<img width="584" alt="Screen Shot 2023-01-05 at 1 15 19 AM" src="https://user-images.githubusercontent.com/120619503/210714249-d754b33e-ff9e-470b-8975-910e038ce106.png">
+
+_`HINT: Got to Home--> Projects-->Create Project. The name of the project needs to be in lowercase`_
+
+6. Deploy Turbonomic in this project via Operator Hub as shown below:
+<img width="584" alt="Screen Shot 2023-01-05 at 1 15 35 AM" src="https://user-images.githubusercontent.com/120619503/210714279-310b7f4d-feab-4751-8e25-9c0f034d14ba.png">
+
 
 
 
