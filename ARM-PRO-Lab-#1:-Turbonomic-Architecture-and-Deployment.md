@@ -96,11 +96,12 @@ _`HINT: Go to OperatorHub, search for the keyword "turbonomic". You will see sev
 
 > 10b) Use the value copied in the previous step to update the xl-release yaml file with the OpenShift Security Context as shown below. Make sure that the code is indented to align with the tag line.  Click "Save"
 
-``` securityContext:
+``` 
+    securityContext:
       fsGroup: 1000630000
 ```
 
-> 10c) Confirm all pods are running and in **ready state 1/1**. This could take a few minutes after saving the changes made in the yaml file in the previous step
+> 10c) Confirm all pods are running and in **Ready state 1/1**. This could take a few minutes after saving the changes made in the yaml file in the previous step
 
 <img width="584" alt="Screen Shot 2023-01-05 at 2 16 11 AM" src="https://user-images.githubusercontent.com/120619503/210723317-ead42d56-a2f5-44ce-84ba-19642f0ad2fa.png">
 
