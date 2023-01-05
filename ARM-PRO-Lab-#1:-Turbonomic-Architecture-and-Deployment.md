@@ -70,6 +70,18 @@ _`HINT: Go to OperatorHub, search for the keyword "turbonomic". You will see sev
 7. Once installed, find the Turbonomic Platform Operator under **Installed Operators**
 <img width="584" alt="Screen Shot 2023-01-05 at 1 23 03 AM" src="https://user-images.githubusercontent.com/120619503/210715283-1127ffd8-76f8-434d-a589-914e8c4ed430.png">
 
+8. Click on _"Turbonomic Platform Operator"_, and then click _"Create Xl"_
+
+<img width="928" alt="Screen Shot 2023-01-05 at 1 47 08 AM" src="https://user-images.githubusercontent.com/120619503/210718686-f46401de-9119-4ca0-8bb7-9d123da1e00c.png">
+
+9. When creating Xl, you may use the Form view to configure some of the probes
+
+<img width="928" alt="Screen Shot 2023-01-05 at 1 47 31 AM" src="https://user-images.githubusercontent.com/120619503/210718710-624916cc-d413-40a8-bb0d-5d17185c7fa6.png">
+
+> 9a) Enable Vcenter, AWS, Azure, and GCP probes
+
+> 9b) After reviewing the selections, click "Create" to create Xl
+
 
 
 
