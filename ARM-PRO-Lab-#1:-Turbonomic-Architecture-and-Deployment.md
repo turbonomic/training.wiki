@@ -26,6 +26,11 @@ This Lab Manual is a supplement for the course slides. These lab exercise will h
 > 1d) When the request is submitted, you will get an email stating that "_Your environment is being provisioned_"
 <img width="396" alt="Screen Shot 2023-01-04 at 11 09 26 PM" src="https://user-images.githubusercontent.com/120619503/210700581-5730d050-6c14-4513-96b3-dd1c985564e4.png">
 
+> 1e) If the request fails, you will receive below message. You may either contact support or request a new cluster.
+<img width="396" alt="Screen Shot 2023-01-04 at 11 26 05 PM" src="https://user-images.githubusercontent.com/120619503/210701634-a5d0e584-d3c7-4ec5-957a-f3486f520eb8.png">
+
+
+
 ***
 
 
@@ -46,3 +51,4 @@ Step#2: Do the following:
 
 
 
+> 
