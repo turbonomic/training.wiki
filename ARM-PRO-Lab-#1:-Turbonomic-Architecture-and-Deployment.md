@@ -74,7 +74,7 @@ _`HINT: Go to OperatorHub, search for the keyword "turbonomic". You will see sev
 
 <img width="584" alt="Screen Shot 2023-01-05 at 1 47 08 AM" src="https://user-images.githubusercontent.com/120619503/210718686-f46401de-9119-4ca0-8bb7-9d123da1e00c.png">
 
-9. When creating Xl, you may use the Form view to configure some of the probes
+9. When creating **Xl**, you may use the Form view to configure some of the probes
 
 <img width="584" alt="Screen Shot 2023-01-05 at 1 47 31 AM" src="https://user-images.githubusercontent.com/120619503/210718710-624916cc-d413-40a8-bb0d-5d17185c7fa6.png">
 
@@ -82,11 +82,11 @@ _`HINT: Go to OperatorHub, search for the keyword "turbonomic". You will see sev
 
 <img width="584" alt="Screen Shot 2023-01-05 at 1 49 53 AM" src="https://user-images.githubusercontent.com/120619503/210719092-dea2b01d-f7e1-4cda-b1af-40a372bd4fe1.png">
 
-> 9b) After reviewing the selections, click "Create" to create Xl
+> 9b) After reviewing the selections, click "Create" to create **Xl**
 
 <img width="584" alt="Screen Shot 2023-01-05 at 1 50 11 AM" src="https://user-images.githubusercontent.com/120619503/210719112-57d167b7-1ae6-4dd4-882a-cab1148b4171.png">
 
-10. Under Projects: ReplicaSets, you will see errors in the Events as shown below. To resolve this, you will need to update the OpenShift Security Context in the subsequent steps
+10. Under **Projects: ReplicaSets**, you will see errors in the Events as shown below. To resolve this, you will need to update the OpenShift Security Context in the subsequent steps
 
 <img width="584" alt="Screen Shot 2023-01-05 at 2 18 39 AM" src="https://user-images.githubusercontent.com/120619503/210723761-7f5d0827-9f80-497f-b5bb-0b80c3b4fd01.png">
 
@@ -94,19 +94,30 @@ _`HINT: Go to OperatorHub, search for the keyword "turbonomic". You will see sev
 
 <img width="584" alt="Screen Shot 2023-01-05 at 2 17 29 AM" src="https://user-images.githubusercontent.com/120619503/210723557-266f9d96-b57a-4df9-bf3c-2ebe962d16e8.png">
 
-> 10b) Use the value copied in the previous step to update the xl-release yaml file with the OpenShift Security Context as shown below. Make sure that the code is indented to align with the tag line.  Click "Save"
+> 10b) Use the value copied in the previous step to update the **xl-release** _yaml_ file with the OpenShift Security Context as shown below. Make sure that the code is indented to align with the _tag_ line.  Click "Save"
 
 ``` 
     securityContext:
       fsGroup: 1000630000
 ```
 
-> 10c) Confirm all pods are running and in **Ready state 1/1**. This could take a few minutes after saving the changes made in the yaml file in the previous step
+> 10c) Confirm all pods are running and in **Ready state 1/1**. This could take a few minutes after saving the changes made in the _yaml_ file in the previous step
 
 <img width="584" alt="Screen Shot 2023-01-05 at 2 16 11 AM" src="https://user-images.githubusercontent.com/120619503/210723317-ead42d56-a2f5-44ce-84ba-19642f0ad2fa.png">
 
 
 _`HINT: Go to Workloads-->Pods, to check the status of the individual pods`_
+
+11. Edit the **xl-release** _yaml_ file to have Turbonomic create an OpenShift route to the **nginx** service
+
+11a) Copy the following lines of code to update the **xl-release** _yaml_ file and save the changes. Make sure that the code is indented to align with _global_ line. Click "Save"
+
+12. Under **Networking: Routes**, check the route for the **nginx** service. This is the URL to access your Turbonomic instance
+
+13. Click on the URL from the previous step.  You will need to set the credentials on first time login for _**administrator**_ user, set the password as _**armpro**_
+
+14. **Congratulations!** You can successfully deployed Turbonomic application in your OpenShift cluster. Please send the URL of your Turbonomic instance along with its credentials (if different than _**armpro**_) to the email addresses below:
+**> divya.singal@ibm.com; IBM-Turbonomic-Education@ibm.onmicrosoft.com**
 
 
 
