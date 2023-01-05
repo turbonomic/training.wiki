@@ -72,15 +72,19 @@ _`HINT: Go to OperatorHub, search for the keyword "turbonomic". You will see sev
 
 8. Click on _"Turbonomic Platform Operator"_, and then click _"Create Xl"_
 
-<img width="928" alt="Screen Shot 2023-01-05 at 1 47 08 AM" src="https://user-images.githubusercontent.com/120619503/210718686-f46401de-9119-4ca0-8bb7-9d123da1e00c.png">
+<img width="584" alt="Screen Shot 2023-01-05 at 1 47 08 AM" src="https://user-images.githubusercontent.com/120619503/210718686-f46401de-9119-4ca0-8bb7-9d123da1e00c.png">
 
 9. When creating Xl, you may use the Form view to configure some of the probes
 
-<img width="928" alt="Screen Shot 2023-01-05 at 1 47 31 AM" src="https://user-images.githubusercontent.com/120619503/210718710-624916cc-d413-40a8-bb0d-5d17185c7fa6.png">
+<img width="584" alt="Screen Shot 2023-01-05 at 1 47 31 AM" src="https://user-images.githubusercontent.com/120619503/210718710-624916cc-d413-40a8-bb0d-5d17185c7fa6.png">
 
 > 9a) Enable Vcenter, AWS, Azure, and GCP probes
 
+<img width="584" alt="Screen Shot 2023-01-05 at 1 49 53 AM" src="https://user-images.githubusercontent.com/120619503/210719092-dea2b01d-f7e1-4cda-b1af-40a372bd4fe1.png">
+
 > 9b) After reviewing the selections, click "Create" to create Xl
+
+<img width="584" alt="Screen Shot 2023-01-05 at 1 50 11 AM" src="https://user-images.githubusercontent.com/120619503/210719112-57d167b7-1ae6-4dd4-882a-cab1148b4171.png">
 
 
 
