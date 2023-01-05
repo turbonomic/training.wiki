@@ -45,7 +45,7 @@ _`HINT: Once the status is updated to "Ready", your ROKS Cluster is available to
 <img width="359" alt="Screen Shot 2023-01-04 at 11 43 02 PM" src="https://user-images.githubusercontent.com/120619503/210703412-d950f663-4e89-420c-8678-d18ad0efbcc3.png">
 
 ## Multi-Node Deployment in OpenShift
-### In this section, the lab exercises will walk you through the process of accessing your ROKS Cluster in IBM Cloud and deploying Turbonomic application using Operator Hub.
+### In this section, the lab exercises will walk you through the process of accessing your ROKS Cluster in IBM Cloud and deploying Turbonomic application using OperatorHub.
 
 4. Once you click on your Cluster URL, you should be able to view your cluster details
 <img width="584" alt="Screen Shot 2023-01-05 at 1 02 38 AM" src="https://user-images.githubusercontent.com/120619503/210712623-2cc1db16-1d40-4917-90cd-c006bd5d74ce.png">
@@ -54,14 +54,21 @@ _`HINT: When you click on the "OpenShift Web Console" button, it will auto login
 
 <img width="584" alt="Screen Shot 2023-01-05 at 1 02 55 AM" src="https://user-images.githubusercontent.com/120619503/210712633-8a595fd5-3020-4d25-b478-7463c6251e41.png">
 
-5. Create a new Project and name it as YourFirstName
+5. Create a new Project and name it as _YourFirstName_
 <img width="584" alt="Screen Shot 2023-01-05 at 1 15 19 AM" src="https://user-images.githubusercontent.com/120619503/210714249-d754b33e-ff9e-470b-8975-910e038ce106.png">
 
 _`HINT: Got to Home--> Projects-->Create Project. The name of the project needs to be in lowercase`_
 
-6. Deploy Turbonomic in this project via Operator Hub as shown below:
+6. Deploy Turbonomic in this project via OperatorHub as shown below:
 <img width="584" alt="Screen Shot 2023-01-05 at 1 15 35 AM" src="https://user-images.githubusercontent.com/120619503/210714279-310b7f4d-feab-4751-8e25-9c0f034d14ba.png">
 
+_`HINT: Go to OperatorHub, search for the keyword "turbonomic". You will see several Turbonomic Platform Operator options.  Install the Certified version of the Turbonomic Operator`_
+
+<img width="584" alt="Screen Shot 2023-01-05 at 1 22 48 AM" src="https://user-images.githubusercontent.com/120619503/210715210-5b44b452-5b0f-405a-8468-f805d26bfbb5.png">
+
+
+7. Once installed, find the Turbonomic Platform Operator under **Installed Operators**
+<img width="584" alt="Screen Shot 2023-01-05 at 1 23 03 AM" src="https://user-images.githubusercontent.com/120619503/210715283-1127ffd8-76f8-434d-a589-914e8c4ed430.png">
 
 
 
