@@ -9,29 +9,53 @@ This Lab Manual is a supplement for the course slides. These lab exercise will h
 
 1. Access the request site: [https://techzone.ibm.com/collection/custom-roks-vmware-requests](https://techzone.ibm.com/collection/custom-roks-vmware-requests)
 
-`HINT: You do not need to be connected to the IBM Cisco AnyConnect VPN to access the request site. Just prompt for your IBM W3 login is sufficient.`
+_`HINT: You do not need to be connected to the IBM Cisco AnyConnect VPN to access the request site. Just prompt for your IBM W3 login is sufficient`_
 
-> 1a) Under the "Environments" section, select the option for **IBM RedHat OpenShift Kubernetes Service (ROKS)**.
+> 1a) Under the _"Environments"_ section, select the option for **IBM RedHat OpenShift Kubernetes Service (ROKS)**
 <img width="584" alt="1a" src="https://user-images.githubusercontent.com/120619503/210699719-8e0df6c6-5000-45f3-a9dc-4d0b398bcc1a.png">
 
 
-> 1b) Select your reservation type and choose the "Reserve Now" option.
+> 1b) Select your reservation type and choose the _"Reserve Now"_ option
 <img width="584" alt="1b" src="https://user-images.githubusercontent.com/120619503/210699728-98ee09bc-1688-441e-b2fc-61c1b154fb96.png">
 
 
-> 1c) Provide a name and select the purpose of this Cluster. Enter the End Date and Time (maximum for up to 3 days). Select the Preferred Geography of this Cluster.
+> 1c) Provide a _"Name"_ and select the _"Purpose"_ of this Cluster. Enter the _"End Date"_ and _"Time"_ (maximum for up to 3 days). Select the _"Preferred Geography"_ of this Cluster
 <img width="584" alt="Screen Shot 2023-01-04 at 11 09 10 PM" src="https://user-images.githubusercontent.com/120619503/210700558-794796cd-4e79-4b30-b23a-b0b8811deba3.png">
 
 
-> 1d) When the request is submitted, you will get an email stating that "_Your environment is being provisioned_"
+> 1d) When the request is submitted, you will get an email stating that _"Your environment is being provisioned"_
 <img width="396" alt="Screen Shot 2023-01-04 at 11 09 26 PM" src="https://user-images.githubusercontent.com/120619503/210700581-5730d050-6c14-4513-96b3-dd1c985564e4.png">
 
 > 1e) If the request fails, you will receive below message. You may either contact support or request a new cluster.
 <img width="396" alt="Screen Shot 2023-01-04 at 11 26 05 PM" src="https://user-images.githubusercontent.com/120619503/210701634-a5d0e584-d3c7-4ec5-957a-f3486f520eb8.png">
 
+***
+2. Go to _"My Reservations"_ to view your current and past reservations
 
+_`HINT: Once the status is updated to "Ready", your ROKS Cluster is available to use`_
+
+<img width="584" alt="Screen Shot 2023-01-04 at 11 36 10 PM" src="https://user-images.githubusercontent.com/120619503/210702648-718b7b59-4d45-4439-9244-e124b19140a5.png">
 
 ***
+3. You will receive an email stating that your environment is ready. Click on the ROKS Cluster URL link included in this email to view your Cluster
+<img width="396" alt="Screen Shot 2023-01-04 at 11 36 35 PM" src="https://user-images.githubusercontent.com/120619503/210702729-965b4a15-cdbe-40f7-a203-7a1c689fa754.png">
+
+> 3a) You may be required to join IBM Cloud using your **@ibm.com** email address to access your newly provisioned ROKS Cluster
+<img width="396" alt="Screen Shot 2023-01-04 at 11 36 51 PM" src="https://user-images.githubusercontent.com/120619503/210702755-48a7edb2-1e0f-4d04-a8ac-7fd82c2414b5.png"> 
+<img width="359" alt="Screen Shot 2023-01-04 at 11 43 02 PM" src="https://user-images.githubusercontent.com/120619503/210703412-d950f663-4e89-420c-8678-d18ad0efbcc3.png">
+
+## Multi-Node Deployment in OpenShift
+### In this section, the lab exercises will walk you through the process of accessing your ROKS Cluster in IBM Cloud and deploying Turbonomic application using Operator Hub.
+
+4. Once you click on your Cluster URL, you should be able to view your cluster details
+<img width="584" alt="Screen Shot 2023-01-05 at 1 02 38 AM" src="https://user-images.githubusercontent.com/120619503/210712623-2cc1db16-1d40-4917-90cd-c006bd5d74ce.png">
+
+_`HINT: When you click on the "OpenShift Web Console" button, it will auto login as shown below and gives you full access to the Operator Hub for Turbonomic installation.  Make sure that pop-ups are enabled`_
+
+<img width="584" alt="Screen Shot 2023-01-05 at 1 02 55 AM" src="https://user-images.githubusercontent.com/120619503/210712633-8a595fd5-3020-4d25-b478-7463c6251e41.png">
+
+
+
 
 
 
