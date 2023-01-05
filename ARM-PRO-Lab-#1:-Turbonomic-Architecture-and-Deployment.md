@@ -86,6 +86,26 @@ _`HINT: Go to OperatorHub, search for the keyword "turbonomic". You will see sev
 
 <img width="584" alt="Screen Shot 2023-01-05 at 1 50 11 AM" src="https://user-images.githubusercontent.com/120619503/210719112-57d167b7-1ae6-4dd4-882a-cab1148b4171.png">
 
+10. Under Projects: ReplicaSets, you will see errors in the Events as shown below. To resolve this, you will need to update the OpenShift Security Context in the subsequent steps
+
+<img width="584" alt="Screen Shot 2023-01-05 at 2 18 39 AM" src="https://user-images.githubusercontent.com/120619503/210723761-7f5d0827-9f80-497f-b5bb-0b80c3b4fd01.png">
+
+> 10a) Find the Security Context for your Project by viewing its _yaml_ file and finding (copy) the value highlighted in red below:
+
+<img width="584" alt="Screen Shot 2023-01-05 at 2 17 29 AM" src="https://user-images.githubusercontent.com/120619503/210723557-266f9d96-b57a-4df9-bf3c-2ebe962d16e8.png">
+
+> 10b) Use the value copied in the previous step to update the xl-release yaml file with the OpenShift Security Context as shown below. Make sure that the code is indented to align with the tag line.  Click "Save"
+
+``` securityContext:
+      fsGroup: 1000630000
+```
+
+> 10c) Confirm all pods are running and in **ready state 1/1**. This could take a few minutes after saving the changes made in the yaml file in the previous step
+
+<img width="584" alt="Screen Shot 2023-01-05 at 2 16 11 AM" src="https://user-images.githubusercontent.com/120619503/210723317-ead42d56-a2f5-44ce-84ba-19642f0ad2fa.png">
+
+
+_`HINT: Go to Workloads-->Pods, to check the status of the individual pods`_
 
 
 
