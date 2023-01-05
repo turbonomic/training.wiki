@@ -112,18 +112,11 @@ _`HINT: Go to OperatorHub, search for the keyword "turbonomic". You will see sev
 
 _`HINT: Go to Workloads-->Pods, to check the status of the individual pods`_
 
-11. Turbonomic supports a remote database for historical data. This configuration allows for high availability, backups, and handling larger IO demands for larger environments or from remote SQL queries. Turbonomic currently supports MariaDB version 10.5.16 and MySQL 5.7. Using a remote database is the best practice for production environment. A containerized database should be used for demo, Proof of Concept (POC), or testing purposes only. In this lab, we will use a containerized database for Turbonomic deployment.
-
-> 11a) To use a containerized database, comment out or remove the externalDbIP or externalDBName parameter from the **xl-release** _yaml_ file
-
-<img width="584" alt="Screen Shot 2023-01-05 at 4 29 49 PM" src="https://user-images.githubusercontent.com/120619503/210883629-fa7795a3-b3dc-446e-a43d-8e3f096ee5f4.png">
-
-
-12. Edit the **xl-release** _yaml_ file to have Turbonomic create an OpenShift route to the **nginx** service
+11. Edit the **xl-release** _yaml_ file to have Turbonomic create an OpenShift route to the **nginx** service
 
 <img width="396" alt="Screen Shot 2023-01-05 at 1 11 28 PM" src="https://user-images.githubusercontent.com/120619503/210851569-d9853c79-6564-406a-8ae4-e8e85d7b03c0.png">
 
-> 12a) Copy the following lines of code to update the **xl-release** _yaml_ file and save the changes. Make sure that the code is indented to align with _global_ line. Click "Save"
+> 11a) Copy the following lines of code to update the **xl-release** _yaml_ file and save the changes. Make sure that the code is indented to align with _global_ line. Click "Save"
 
 ```
   nginx:
@@ -134,15 +127,15 @@ _`HINT: Go to Workloads-->Pods, to check the status of the individual pods`_
     enabled: true
 ```
 
-13. Under **Networking: Routes**, check the route for the **nginx** service. This is the URL to access your Turbonomic instance
+12. Under **Networking: Routes**, check the route for the **nginx** service. This is the URL to access your Turbonomic instance
 
 <img width="584" alt="Screen Shot 2023-01-05 at 1 17 09 PM" src="https://user-images.githubusercontent.com/120619503/210851811-21ce9b8c-e62f-490d-b4ed-7817323e3b3d.png">
 
-14. Click on the URL from the previous step.  You will need to set the credentials on first time login. For _**administrator**_ user, set the password as _**armpro**_
+13. Click on the URL from the previous step.  You will need to set the credentials on first time login. For _**administrator**_ user, set the password as _**armpro**_
 
 <img width="584" alt="Screen Shot 2023-01-05 at 1 17 27 PM" src="https://user-images.githubusercontent.com/120619503/210851851-5244a0b5-b91a-4019-8338-f003024287a6.png">
 
-15. **Congratulations!** You have successfully deployed Turbonomic application in your OpenShift cluster. Please send the URL of your Turbonomic instance along with its credentials (if different than _**armpro**_) to the email addresses below:
+14. **Congratulations!** You have successfully deployed Turbonomic application in your OpenShift cluster. Please send the URL of your Turbonomic instance along with its credentials (if different than _**armpro**_) to the email addresses below:
 
                    divya.singal@ibm.com; IBM-Turbonomic-Education@ibm.onmicrosoft.com
 
