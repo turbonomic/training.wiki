@@ -101,7 +101,11 @@ _`HINT: Go to OperatorHub, search for the keyword "turbonomic". You will see sev
       fsGroup: 1000630000
 ```
 
-> 10c) Confirm all pods are running and in **Ready state 1/1**. This could take a few minutes after saving the changes made in the _yaml_ file in the previous step
+> 10c) Turbonomic supports a remote database for historical data. This configuration allows for high availability, backups, and handling larger IO demands for larger environments or from remote SQL queries. Turbonomic currently supports MariaDB version 10.5.16 and MySQL 5.7. Using a remote database is the best practice for production environment. A containerized database should be used for demo, Proof of Concept (POC), or testing purposes only. In this lab, we will use a containerized database for Turbonomic deployment. To use a containerized database, comment out or remove the externalDbIP or externalDBName parameter from the **xl-release** _yaml_ file
+
+<img width="584" alt="Screen Shot 2023-01-05 at 4 29 49 PM" src="https://user-images.githubusercontent.com/120619503/210883629-fa7795a3-b3dc-446e-a43d-8e3f096ee5f4.png">
+
+> 10d) Confirm all pods are running and in **Ready state 1/1**. This could take a few minutes after saving the changes made in the _yaml_ file in the previous step
 
 <img width="584" alt="Screen Shot 2023-01-05 at 2 16 11 AM" src="https://user-images.githubusercontent.com/120619503/210723317-ead42d56-a2f5-44ce-84ba-19642f0ad2fa.png">
 
