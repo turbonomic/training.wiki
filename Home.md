@@ -9,10 +9,10 @@ Here is the list of upcoming training sessions:
 
 | Course Number | Course | Delivery | Schedule | Register |
 | ----------- | ----------- | --------- | --------- | --------- |
-| Cloud ARM Master | Remote | Mar 6-10, 2023 at 9:00 am - 1:00 pm, ET| [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
-| ARM Foundations | Onsite in Amsterdam | Mar 14-16, 2023 at 9:00 am - 05:00 pm, local time | [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
-| ARM Foundations | Hybrid Remote | Mar 13-24, 2023| [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
-| ARM PROfessional | Remote | Mar 20-24, 2023, 9:00 am - 5:00 pm, ET| [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
+| TN935G | Cloud ARM Master | Remote | Mar 6-10, 2023 at 9:00 am - 1:00 pm, ET| [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
+| TN900G | ARM Foundations | Onsite in Amsterdam | Mar 14-16, 2023 at 9:00 am - 05:00 pm, local time | [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
+| TN900G| ARM Foundations | Hybrid Remote | Mar 13-24, 2023| [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
+| TN950G| ARM PROfessional | Remote | Mar 20-24, 2023, 9:00 am - 5:00 pm, ET| [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
 
 For questions and further information, please contact [Martha Kramer](mailto:martha.kramer@ibm.com).
 
