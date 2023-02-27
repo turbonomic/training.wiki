@@ -7,7 +7,7 @@ IBM Turbonomic offers 3 tiers of training:
 
 Here is the list of upcoming training sessions:
 
-| Course # | Course | Delivery | Schedule | Register |
+| Course# | Course | Delivery | Schedule | Register |
 | ----------- | ----------- | --------- | --------- | --------- |
 |   TN935G   | Cloud ARM Master | Remote | Mar 6-10, 2023 at 9:00 am - 1:00 pm, ET| [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
 | TN900G | ARM Foundations | Onsite in Amsterdam | Mar 14-16, 2023 at 9:00 am - 05:00 pm, local time | [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
