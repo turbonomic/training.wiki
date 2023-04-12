@@ -24,7 +24,7 @@ This credential earner has demonstrated subject matter expertise in the Turbonom
 
 
 _________________________________________________
-# # # For questions related to earning this badge, reach out to [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com).
+# For questions related to earning this badge, reach out to [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com).
 
 # # # Credly Support: For questions related to your Credly badge earner account and profile, as well as issues related to claiming your badge after receiving a notification, go to [support.credly.com](http://support.credly.com/).
 
