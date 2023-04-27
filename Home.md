@@ -9,9 +9,8 @@ Here is the list of upcoming training sessions:
 
 | Course# | Course | Delivery | Schedule | Register |
 | ----------- | ----------- | --------- | --------- | --------- |
-| TN900G | ARM Foundations | Hybrid Remote | Apr 10-21, 2023 | [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
-|   TN935G   | Cloud ARM Master | Remote | Apr 10-21, 2023 at 9:30 am - 1:00 pm, ET| [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
 | TN900G| ARM Foundations | Remote | May 8-12, 2023 at 9:00 am - 12:00 pm ET | [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
+| TN900G | ARM Foundations | Hybrid Remote | May 15-26, 2023 | [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
 |   TN935G   | Cloud ARM Master | Remote | May 15-19, 2023 at 9:30 am - 1:00 pm, ET| [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
 |   TN935G   | Cloud ARM Master | Remote | May 22-26, 2023 at 9:30 am - 1:00 pm, ET| [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com) |
 
