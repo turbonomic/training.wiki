@@ -7,3 +7,4 @@ IBM Turbonomic offers 3 tiers of training:
 
 For questions and further information, please contact our team at ibm_turbonomic_enablement@wwpdl.vnet.ibm.com.
 
+| Course Code | Course Name | Course Date and Time | Register |
