@@ -9,4 +9,6 @@ For questions and further information, please contact our team at ibm_turbonomic
 
 | Course Code | Course Name | Course Date and Time | Register |
 |-------|-------|-------|------|
+|TN900G| IBM Turbonomic ARM Foundations| July 24 - August 1 | Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
+
 
