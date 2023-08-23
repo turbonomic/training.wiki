@@ -9,9 +9,10 @@ For questions and further information, please contact our team at ibm_turbonomic
 
 | Course Code | Course Name | Course Date and Time | Delivery Method | Register | 
 |-------|-------|-------|------|-----|
-|TN900G| IBM Turbonomic ARM Foundations| July 24 - August 4, 2023 | Hybrid Remote | Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
-|TN935G| IBM Turbonomic Cloud ARM Master| August 24-30, 2023, 9:00am-1:30pm  | Remote | Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
-|TN900G| IBM Turbonomic ARM Foundations| September 11-22, 2023 | Hybrid Remote | Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
+|TN900G| IBM Turbonomic ARM Foundations | July 24 - August 4, 2023 | Hybrid Remote | Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
+|TN935G| IBM Turbonomic Cloud ARM Master | August 24-30, 2023, 9:00am-1:30pm  | Remote | Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
+|TN900G| IBM Turbonomic ARM Foundations | September 11-22, 2023 | Hybrid Remote | Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
+|TN900G| IBM Turbonomic ARM Foundations | October 16-27, 2023 | Hybrid Remote | Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
 
 
 
