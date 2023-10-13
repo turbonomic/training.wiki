@@ -4,6 +4,7 @@
 | --------------------------------------- | ------------ | ------ |
 |Cloud Pak for AIOPs Associate 4 | Coming Soon.....|This badge earner has demonstrated using incident management techniques to perform root cause analysis for alerts on IT resources. The badge earner understands how events are grouped, view topology of IT entities, advise others on the availability of IT algorithms, and use a Runbook to automate a resolution. |
 
+_________________________________________________
 _For questions related to earning this badge, reach out to [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com)._
 
 _Credly Support: For questions related to your Credly badge earner account and profile, as well as issues related to claiming your badge after receiving a notification, go to [support.credly.com](http://support.credly.com/)._
