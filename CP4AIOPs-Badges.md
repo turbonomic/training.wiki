@@ -2,7 +2,7 @@
 
 |     Name     | Skill Credential | Details |
 | --------------------------------------- | ------------ | ------ |
-|Cloud Pak for AIOPs Associate 4 | Coming Soon.....|This badge earner has demonstrated using incident management techniques to perform root cause analysis for alerts on IT resources. The badge earner understands how events are grouped, view topology of IT entities, advise others on the availability of IT algorithms, and use a Runbook to automate a resolution. |
+|Cloud Pak for AIOPs Associate 4 | ![](https://github.com/turbonomic/training/blob/main/images/CP4AIOps-associate.png)|This badge earner has demonstrated using incident management techniques to perform root cause analysis for alerts on IT resources. The badge earner understands how events are grouped, view topology of IT entities, advise others on the availability of IT algorithms, and use a Runbook to automate a resolution. |
 
 _________________________________________________
 _For questions related to earning this badge, reach out to [IBM-Turbonomic-Education@ibm.onmicrosoft.com](mailto:IBM-Turbonomic-Education@ibm.onmicrosoft.com)._
