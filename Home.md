@@ -9,7 +9,6 @@ For questions and further information, please contact our team at ibm_turbonomic
 
 | Course Code | Course Name | Course Date and Time | Delivery Method | Register | 
 |---------------|-----------|------------|---------------|---------|
-
 | TN900G | IBM Turbonomic ARM Foundations | January 22-February 2nd, 2024 | Hybrid Remote (*)| Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
 | TN935G | IBM Turbonomic Cloud ARM Master | February 5-9, 2024, 9:00am-1:30pm  | Remote | Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
 
