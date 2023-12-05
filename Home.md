@@ -9,10 +9,11 @@ For questions and further information, please contact our team at ibm_turbonomic
 
 | Course Code | Course Name | Course Date and Time | Delivery Method | Register | 
 |---------------|-----------|------------|---------------|---------|
-| TN935G | IBM Turbonomic Cloud ARM Master | November 6-10, 2023, 9:00am-1:30pm  | Remote | Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
-| TN900G | IBM Turbonomic ARM Foundations | November 13-24, 2023 | Hybrid Remote (*)| Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
 
-(*) In hybrid remote delivery, the class spans 2 weeks and includes 2 meetings per week (a total of 4 class discussions) with expert instructors.  Participants get access to the course recordings and lab books in Week 1.  They get access to the lab environment and quizzes in Week 2. This modality offers much more flexibility to participants to self-study while still providing access to expert instructors.
+| TN900G | IBM Turbonomic ARM Foundations | January 22-February 2nd, 2024 | Hybrid Remote (*)| Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
+| TN935G | IBM Turbonomic Cloud ARM Master | February 5-9, 2024, 9:00am-1:30pm  | Remote | Email: ibm_turbonomic_enablement@wwpdl.vnet.ibm.com |
+
+(*) In hybrid remote delivery, the class spans 2 weeks and includes 4 class discussions (2 meetings per week) with expert instructors.  Participants get access to the course material including student notebooks, recordings, and exercise guide starting Week 1.  They get access to the lab environment and quizzes in the Week 2. This modality offers much more flexibility to participants to self-study while still providing access to expert instructors.
 
 
 
