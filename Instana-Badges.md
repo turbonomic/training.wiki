@@ -2,7 +2,8 @@
 
 |     Name     | Skill Credential | Details |
 | --------------------------------------- | ------------ | ------ |
-|[IBM Instana Observability Administrator](https://www.credly.com/org/ibm/badge/ibm-instana-observability-administrator) | ![](https://github.com/turbonomic/training/blob/main/images/InstanaOA.png) |The badge earner is able to perform basic observability and application performance monitoring functions using IBM Instana Observability, including: navigating the user interface and dashboards; creating application perspectives; trace the various kinds of events; create custom events, alerts, and alert channels; manage roles with user and group permissions; and create custom dashboards. |
+|[IBM Instana Operator](https://www.credly.com/org/ibm/badge/ibm-instana-operator) | pic coming soon |This badge validates the knowledge accrued from the IBM Instana Foundations course. This badge earner has demonstrated proficiency in navigating the IBM Instana user interface, working with Infrastructure maps, Application Perspectives and services, analytics and tracing, events, and alerts, and working with synthetic monitoring and creating custom dashboards. Earner can also explain key Instana differentiators and understands the basics of IBM Instana architecture. |
+
 | [IBM Instana Observability Advanced Administrator](https://www.credly.com/org/ibm/badge/ibm-instana-observability-advanced-administrator) | ![](https://github.com/turbonomic/training/blob/main/images/InstanaOAA.png) | The badge earner is able to install agents on various platforms, such as Docker, directly to the host, YAML, Operator, and Helm chart. They can pin an agent to a specific version. They can also configure and instrument a website for End User Monitoring (EUM) and view website monitoring page metrics. They can use the Web REST API to perform Instana functions programmatically, and they can integrate Grafana with Instana instances to produce federated dashboards. |
 
 
